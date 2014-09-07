@@ -6,3 +6,6 @@
 * Designing an algorithm
 * Implementing the algorithm
 * Testing/validating with data
+
+##The small-world problem
+* Milgram experiment
