@@ -19,3 +19,7 @@
 * Upper bound O(n).
 * Lower bound \Omega(n).
 * Sandwich bound \theta(n).
+
+# Module 3
+## Sorting
+* 
