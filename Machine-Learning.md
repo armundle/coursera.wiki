@@ -16,3 +16,6 @@
 - Squared error cost function: Commonly used for linear regression problems.
 - Minimize cost function.
 
+## Gradient Descent Algorithm
+
+
