@@ -18,4 +18,8 @@
 
 ## Gradient Descent Algorithm
 
+# Multivariate linear regression
+- h_\{theta}(x) = \Sigma_{i = 0 to n}\{theta}_i x_i
+- Use gradient descent to find the variable values.
+- Feature scaling to improve convergence rate of gradient descent: normalize feature values; mean normalization.
 
