@@ -37,3 +37,5 @@
 - Fails to generalize, predict unseen data.
 - Reduce some features; model selection.
 - Regularization - keep all the features, reduce the magnitude/value of some features.
+## Cost Function
+- Penalizing parameters makes for a simpler hypothesis, less prone to over fitting.
