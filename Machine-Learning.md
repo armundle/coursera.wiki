@@ -30,3 +30,10 @@
 
 # Multiclass classification
 - One vs All.
+
+# Regularization
+## Over Fitting
+- High variance - not enough data to constrain it.
+- Fails to generalize, predict unseen data.
+- Reduce some features; model selection.
+- Regularization - keep all the features, reduce the magnitude/value of some features.
