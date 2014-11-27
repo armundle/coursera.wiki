@@ -23,3 +23,10 @@
 - Use gradient descent to find the variable values.
 - Feature scaling to improve convergence rate of gradient descent: normalize feature values; mean normalization.
 
+# Alternate to Gradient Descent
+- Conjugate Descent
+- BFGS
+- LBFGS
+
+# Multiclass classification
+- One vs All.
