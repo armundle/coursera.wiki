@@ -37,6 +37,16 @@
 - Fails to generalize, predict unseen data.
 - Reduce some features; model selection.
 - Regularization - keep all the features, reduce the magnitude/value of some features.
+
 ## Cost Function
 - Penalizing parameters makes for a simpler hypothesis, less prone to over fitting.
 - Minimize regularized cost function.
+
+# Bias vs Variance
+## Regularization
+- large \lambda : high bias, underfit; small \lambda : high variance, overfit.
+- If a learning algorithm has high bias, more training data will not help much.
+- If a learning algorithm has high variance, more training data will help my exposing the gap between training and cross validation error.
+
+# Learning Curves
+- Plot error vs training size and see what the learning algorithm suffers from - high bias or high variance.
