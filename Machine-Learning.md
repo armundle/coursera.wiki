@@ -50,3 +50,16 @@
 
 # Learning Curves
 - Plot error vs training size and see what the learning algorithm suffers from - high bias or high variance.
+
+# Tips
+- Plot learning curves.
+- Error analysis - manually looking at the error cases and analyzing them is quite useful.
+- Numerical evaluation with/without using stemming software; upper case/lower case.
+- Don't spend too much time with the quick and dirty implementation and see what works, what doesn't. Go on about fine tuning, improving the algorithm, model from there on.
+
+## Skewed Classes
+- Use precision and recall to evaluate.
+- Model/algorithm with high precision and high recall performs very well despite skewed classes.
+- There is a trade off involved between precision and recall.
+- Precision and recall can be compared using average: (P + R )/ 2; not the best way to compare.
+- Using F-score is a better way: Harmonic meant of P and R.
