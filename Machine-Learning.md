@@ -63,3 +63,12 @@
 - There is a trade off involved between precision and recall.
 - Precision and recall can be compared using average: (P + R )/ 2; not the best way to compare.
 - Using F-score is a better way: Harmonic meant of P and R.
+
+#Unsupervised Learning
+
+- Clustering algorithms
+-- Market segmentation; SNA; Organize computing clusters; Astronomical data analysis.
+
+##k-means algorithm
+- Most popular and widely used clustering algorithm.
+- Iterative algorithm: 1. Cluster assignment step. 2. Grouping.
