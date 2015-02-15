@@ -72,3 +72,4 @@
 ##k-means algorithm
 - Most popular and widely used clustering algorithm.
 - Iterative algorithm: 1. Cluster assignment step. 2. Grouping.
+ 
