@@ -44,3 +44,6 @@
 - e.g. which products are purchased together, code segment analysis, word sequences in a corpus, etc.
 - Finding inherent regularities in a data set.
 
+# TODO
+- Patterns and association rules
+- Closed and max patterns.
