@@ -37,3 +37,10 @@
 - Mining biological data - gene, microarray, protein, biological networks.
 - Mining social and information networks - finding communities, information diffusion, interaction within networks.
 - Invisible data mining! - clickstream analysis etc.
+
+## Pattern Discovery
+- Patterns are set of items, subsequences or substructures that are strongly correlated in a data set.
+- Represent intrinsic and important properties of datasets.
+- e.g. which products are purchased together, code segment analysis, word sequences in a corpus, etc.
+- Finding inherent regularities in a data set.
+
